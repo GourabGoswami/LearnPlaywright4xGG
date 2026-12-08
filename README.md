@@ -27,6 +27,7 @@ npx playwright test tests/Locator_Commands/Assignment1.spec.ts
 
 The appointment test opens the CURA demo, logs in, fills the appointment form, and verifies the appointment confirmation.
 
-The `Assignment2.spec.ts` login test requires `PLAYWRIGHT_TEST_EMAIL` and
-`PLAYWRIGHT_TEST_PASSWORD` environment variables. Set them in your shell before
-running that test; do not store credentials in the test source.
+The `Assignment2.spec.ts` login test uses the public practice account:
+
+- Email: `student@thetestingacademy.com`
+- Password: `password`
