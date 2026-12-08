@@ -1,5 +1,9 @@
 import { test, expect} from '@playwright/test';
 
+declare const process: {
+    env: Record<string, string | undefined>;
+};
+
 test('Verify Book Appointment', async ({ page }) => {
     const email = process.env.PLAYWRIGHT_TEST_EMAIL;
     const password = process.env.PLAYWRIGHT_TEST_PASSWORD;
