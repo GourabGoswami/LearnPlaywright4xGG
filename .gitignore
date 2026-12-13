@@ -6,3 +6,11 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Local credentials and authenticated session state
+.env
+user-session.json
+
+# Generated test reports and artifacts
+reports/
+tta-report/
