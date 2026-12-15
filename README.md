@@ -31,3 +31,13 @@ The `Assignment2.spec.ts` login test uses the public practice account:
 
 - Email: `student@thetestingacademy.com`
 - Password: `password`
+
+## Web table examples
+
+Run the employee web table assignment:
+
+```bash
+npx playwright test tests/WebTables/WebTablesAssignment.spec.ts
+```
+
+Playwright runs also generate a timestamped custom TTA HTML report in `tta-report/`. The folder's `index.html` links to the latest report, and `history.html` lists previous runs.
