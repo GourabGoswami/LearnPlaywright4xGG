@@ -8,9 +8,12 @@ test('Basic verify how to handle multiple elements ', async ({ page }) => {
     const fg =  links.filter({ hasText : "Forgotten Password"});
     fg.click();
     console.log(fg.getAttribute("href"));
-
+    
+    
     const orderHistory = links.filter({ hasText: 'Order History' });
 
+    
+    
     await page.pause();
 
 
