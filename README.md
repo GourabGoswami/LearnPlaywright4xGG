@@ -31,3 +31,11 @@ The `Assignment2.spec.ts` login test uses the public practice account:
 
 - Email: `student@thetestingacademy.com`
 - Password: `password`
+
+Run the OrangeHRM employee creation and deletion test:
+
+```bash
+npx playwright test tests/WebTables/Assignment.spec.ts
+```
+
+This test signs in to the OrangeHRM demo, creates an employee with a generated ID, searches for that ID in the employee table, and deletes the matching employee.
